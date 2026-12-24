@@ -8,7 +8,7 @@ I enjoy learning new technologies and building practical projects to strengthen 
 
 ### 🛠️ Technical Skills
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,numpy,pandas,sklearn,git,github,vscode" />
+  <img src="https://skillicons.dev/icons?i=python,numpy,pandas,matplotlib,seaborn,sklearn,git,github,vscode" />
 </p>
 
 - **Programming:** Python
