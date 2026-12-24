@@ -7,6 +7,9 @@ I'm an aspiring Generative AI Engineer with a background in Mechanical Engineeri
 I enjoy learning new technologies and building practical projects to strengthen my development skills.
 
 ### 🛠️ Technical Skills
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,numpy,pandas,sklearn,git,github,vscode" />
+</p>
 
 - **Programming:** Python
 - **Data Analysis:** NumPy, Pandas
