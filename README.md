@@ -1,18 +1,48 @@
 # Hi, I'm Arunkumar 👋
 
-Aspiring Python Developer building my skills one project at a time.
+### Aspiring Generative AI Engineer | Python | Machine Learning
 
-- 🐍 Comfortable with core **Python** — file handling, exception handling, CRUD logic, OOP basics
-- 🎨 Building interactive apps with **Streamlit**
-- 📊 Currently learning **NumPy**, **Matplotlib**, and **Seaborn** for data analysis & visualization
-- 🧠 Currently learning **Machine Learning** fundamentals
-- 🤖 Currently exploring **Generative AI** (LLM fundamentals & prompt engineering)
-- 🎓 B.E. Mechanical Engineering @ Dayananda Sagar College of Engineering (2023–2026)
-- 📫 Reach me at **arunkumarms413@gmail.com**
----
+I'm an aspiring Generative AI Engineer with a background in Mechanical Engineering and a growing interest in Python, Machine Learning, and AI-powered applications.
 
-### 📌 Currently learning
-NumPy · Matplotlib · Seaborn · Machine Learning · Generative AI (LLMs & Prompt Engineering)
+I enjoy learning new technologies and building practical projects to strengthen my development skills.
 
-*Open to Python Developer roles and internships where I can keep growing into AI-driven development.*
+### 🛠️ Technical Skills
+
+- **Programming:** Python
+- **Data Analysis:** NumPy, Pandas
+- **Data Visualization:** Matplotlib, Seaborn
+- **Machine Learning:** Scikit-learn, Data Preprocessing, Feature Engineering, Model Evaluation
+- **App Development:** Streamlit
+- **Tools:** Git, GitHub, VS Code, Jupyter Notebook
+
+### 🚀 Projects
+
+**1. Bengaluru House Price Prediction**
+- Built a Machine Learning model to predict house prices in Bengaluru.
+- Developed an interactive application using Streamlit.
+- Deployed the application online.
+
+🔗 [Live Demo](https://arun26-house-price-predictor.streamlit.app/) | [GitHub Repository](https://github.com/arunkumarms26/-Bengaluru-House-Price-Prediction)
+
+**2. Order Management System**
+- Developed a Python-based application using OOP and Streamlit.
+- Implemented CRUD operations with JSON data storage.
+
+🔗 [GitHub Repository](https://github.com/arunkumarms26/Order-Management-System)
+
+### 📚 Currently Learning
+
+- SQL
+- Generative AI and LLMs
+- Retrieval-Augmented Generation (RAG)
+- LangChain and LangGraph
+
+### 🎯 Career Goal
+
+To grow as a Generative AI Engineer by continuously learning, building real-world projects, and developing practical AI solutions.
+
+### 🤝 Connect With Me
+
+- [LinkedIn](https://www.linkedin.com/in/arunkumar-m-s-0b86a638a/)
+- [GitHub](https://github.com/arunkumarms26/)
 
