@@ -7,9 +7,16 @@ I'm an aspiring Generative AI Engineer with a background in Mechanical Engineeri
 I enjoy learning new technologies and building practical projects to strengthen my development skills.
 
 ### 🛠️ Technical Skills
+
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,numpy,pandas,matplotlib,seaborn,sklearn,git,github,vscode" />
+  <img src="https://skillicons.dev/icons?i=python,sklearn,git,github,vscode" />
+  <br/>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white" />
+  <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logo=python&logoColor=white" />
 </p>
+
 
 - **Programming:** Python
 - **Data Analysis:** NumPy, Pandas
